@@ -9,3 +9,6 @@
 | `MySQL Database`          | **Required**      | The main database housing all stored information and main communicator with LoomPlus to access stored offline sotrage from local device. May also be used to store new data pulled using `DataBaseInformer` when local device is available to access the internet.         |
 | `CrossHairs` | **Optional** | Select target websites/pages to execute DataBaseInformer within set Boundary (current page/page range/entire website) Asks user to select text/images that corolate with default and/or user customized tags to be stoed into `MySQL Database`|
 |
+
+## 2. Program Architecture
+![Diagram](doc/ProgramArchitectureV1.0.jpg)
