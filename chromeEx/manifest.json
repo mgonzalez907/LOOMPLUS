@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "PlaceHolder",
+  "version": "0.1",
+  "description": "PlaceHolder",
+  "permissions": ["activeTab", "nativeMessaging"],
+  "browser_action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "images/loomplus_icon16.png",
+      "24": "images/loomplus_icon24.png",
+      "32": "images/loomplus_icon32.png",
+      "48": "images/loomplus_icon48.png",
+      "128": "images/loomplus_icon128.png"
+    }
+  },
+  "icons": {
+    "16": "images/loomplus_icon16.png",
+    "24": "images/loomplus_icon24.png",
+    "32": "images/loomplus_icon32.png",
+    "48": "images/loomplus_icon48.png",
+    "128": "images/loomplus_icon128.png"
+  }
+}
