@@ -11,4 +11,4 @@
 |
 
 ## 2. Program Architecture
-![Diagram](doc/ProgramArchitectureV1.0.jpg)
+![Diagram](doc/ProgramArchitectureV2.0.jpg)
