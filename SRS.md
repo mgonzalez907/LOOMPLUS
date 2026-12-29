@@ -30,10 +30,57 @@
 
 ## 4 LoomPlus requirements
 
-## 5 WebParser-ChromeExtention
+|ID|Requirement|
+|---|---|
+|`FR-LP-001`  |           |
+|`FR-LP-002`  |           |
+|`FR-LP-003`  |           |
+|`FR-LP-004`  |           |
+|`FR-LP-005`  |           |
+
+
+## 5 WebParser-ChromeExtension
+|ID|Requirement|
+|---|---|
+|`FR-CE-001`  |           |
+|`FR-CE-002`  |           |
+|`FR-CE-003`  |           |
+|`FR-CE-004`  |           |
+|`FR-CE-005`  |           |
 
 ## 6 WebParser
+|ID|Requirement|
+|---|---|
+|`FR-WP-001`  |           |
+|`FR-WP-002`  |           |
+|`FR-WP-003`  |           |
+|`FR-WP-004`  |           |
+|`FR-WP=005`  |           |
 
 ## 7 MySQL-Database
+|ID|Requirenent|
+|---|---|
+|`FR-DB-001`  |           |
+|`FR-DB-002`  |           |
+|`FR-DB-003`  |           |
+|`FR-DB-004`  |           |
+|`FR-DB-005`  |           |
 
 ## 8 CrossHairs
+|ID|Requirement|
+|---|---|
+|`FR-CH-001`  |           |
+|`FR-CH-002`  |           |
+|`FR-CH-003`  |           |
+|`FR-CH-004`  |           |
+|`FR-CH-005`  |           |
+
+## 9 LoomMaker
+
+|ID|Requirement|
+|---|---|
+|`FR-LM-001`  |           |
+|`FR-LM-002`  |           |
+|`FR-lM-003`  |           |
+|`FR-LM-004`  |           |
+|`FR-LM-005`   |
