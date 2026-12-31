@@ -1,11 +1,12 @@
 {
   "manifest_version": 3,
-  "name": "PlaceHolder",
+  "name": "WebParser",
   "version": "0.1",
-  "description": "PlaceHolder",
-  "permissions": ["activeTab", "nativeMessaging"],
-  "browser_action": {
+  "description": "The chrome extension to the WebParser tool GitHub: https://github.com/mgonzalez907/LOOMPLUS",
+  "permissions": ["activeTab", "scripting", "nativeMessaging", "sidePanel", "storage"],
+  "action": {
     "default_popup": "popup.html",
+    "side_panel": "sidepanel.html",
     "default_icon": {
       "16": "images/loomplus_icon16.png",
       "24": "images/loomplus_icon24.png",
